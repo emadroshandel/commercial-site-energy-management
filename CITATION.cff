@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite the paper below."
+title: "Commercial-Site Energy Management"
+type: software
+authors:
+  - family-names: Roshandel
+    given-names: Emad
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Energy Management in a Commercial-Site Equipped with Electric Vehicle Charging Stations, Wind Turbines, and Battery Energy Storages"
+  authors:
+    - family-names: Hosseinzadeh
+      given-names: Javad
+    - family-names: Roshandel
+      given-names: Emad
+    - family-names: Attar
+      given-names: Hani
+  collection-title: "2023 2nd International Engineering Conference on Electrical, Energy, and Artificial Intelligence (EICEEAI)"
+  year: 2023
+  start: 1
+  end: 6
+  doi: 10.1109/EICEEAI60672.2023.10590218
